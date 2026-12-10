@@ -1,16 +1,16 @@
-# RVID-GDCNet
+# VDama
 
-**RVID: A Real-World Vehicle Damage Dataset and GDCNet for Instance Segmentation**
+**VDama: A Real-World Vehicle Damage Dataset and GDCNet for Instance Segmentation**
 
 This repository provides the project information for our work on real-world vehicle damage understanding and instance segmentation.
 
 ## Overview
 
-We introduce **RVID**, a real-world vehicle damage dataset, and **GDCNet**, a Generative–Discriminative Coupling Network for vehicle damage instance segmentation.
+We introduce **VDama**, a real-world vehicle damage dataset, and **GDCNet**, a Generative–Discriminative Coupling Network for vehicle damage instance segmentation.
 
-### RVID Dataset
+### VDama Dataset
 
-RVID is collected from real-world vehicle insurance claim scenarios.
+VDama is collected from real-world vehicle insurance claim scenarios.
 
 - **Images:** 9,169
 - **Damage instances:** 23,972 pixel-level instance annotations
